@@ -1,8 +1,6 @@
-Welcome to the RPiSec_Cam wiki!
-
 ### RPi & PanTilt HAT Setup
 #### Assembling the Pan-Tilt HAT
-For complete details on assembling the Pan-Tilt HAT module refer to the follwing tutorial: ***[Assembling Pan-Tilt HAT][3]*** 
+For complete details on assembling the Pan-Tilt HAT module refer to the following tutorial: ***[Assembling Pan-Tilt HAT][3]*** 
 
 <p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="Pan-tilt HAT" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-1.jpg" height="50%" width="50%"></a>
  <p align="center"><strong>Pimoroni Pan-Tilt HAT</strong></p>
