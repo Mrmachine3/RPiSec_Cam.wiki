@@ -1,6 +1,6 @@
-## Objectives:
+## Project Objectives:
 + Deploy a Raspberry Pi with a Pan Tilt HAT
-  + Program script to control pan-tilt hardware 
+  + <s>Program script to control pan-tilt hardware</s>
   + Add scheduled job to run servo control script 
   + Enable logging of servo status and/or script errors, including current positions
   + Enable automated messaging of raspberry pi pan-tilt hardware status
