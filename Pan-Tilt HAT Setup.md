@@ -1,5 +1,4 @@
-### RPi & PanTilt HAT Setup
-#### Assembling the Pan-Tilt HAT
+## Assembling the Pan-Tilt HAT
 For complete details on assembling the Pan-Tilt HAT module refer to the following tutorial: ***[Assembling Pan-Tilt HAT][3]*** 
 
 <p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="Pan-tilt HAT" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-1.jpg" height="50%" width="50%"></a>
@@ -12,7 +11,7 @@ It's best to orient the module so that the head can rotate around the left edge 
 <p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="HAT Orientation" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-3.jpg" height="50%" width="50%"></a>
 <p align="center"><strong>HAT module orientation</strong></p>
 
-#### Connecting the servos
+## Connecting the servos
 Pass the two servo cables through the slot on the PCB labeled *Servo Cables*. Now flip the module to view the underside and connect the two sets of wires up with the brown wires connected to the ground pins, as depicted in the picture below.
 
 <p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="Underside of HAT module" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-4.jpg" height="50%" width="50%"></a>
@@ -20,7 +19,7 @@ Pass the two servo cables through the slot on the PCB labeled *Servo Cables*. No
 
 Connect the pan servo, which moves horizontally, to servo channel 1, and the tilt servo, which that moves vertically, to servo channel 2. These can easily be swapped in software later.
 
-#### Attaching the camera
+## Attaching the camera
 The camera module can be mounted to the pan-tilt hinge mechanism by screwing the camera to the acrylic mounting plates that were included with the Pan-Tilt HAT full kit.
 
 The piece with the t-shaped hole goes directly on top of the front face of the camera module with the camera cable protruding from the top edge of the mount (the one with the more rounded corners).
@@ -36,8 +35,6 @@ An option may be to add a ***[Night Vision Camera Module for Raspberry Pi][5]***
 
 <p align="center"><a href="https://cdn-shop.adafruit.com/970x728/3353-04.jpg"><img alt="Complete Pan-tilt Camera" src="https://cdn-shop.adafruit.com/970x728/3353-04.jpg" height="50%" width="50%"></a></p>
 <p align="center"><strong>Complete Pan-tilt Camera</strong></p>
-
-### ***MORE UPDATES COMING SOON***
 
 <!--
 ### Software Installation
@@ -55,9 +52,6 @@ sudo apt-get install python-smbus opencv-python opencv-data
 ```bash
 sudo raspi-config nonint do_camera 0
 ```
-
-
-
 
 ### Unit Testing
 
