@@ -11,7 +11,7 @@ This github repository contains project files related to building, programming, 
 + Enable direct messaging of image exceptions
 + Remotely access webpage to view live video/image archives
 + Develop ansible playbook to automate setup of IoT device
-+ Develop a web UI (user interface)
++ Develop a web UI (user interface) that ports in all user preferences
 ---
 [1]: https://www.adafruit.com/product/3353
 [2]: https://www.adafruit.com/product/3099i
