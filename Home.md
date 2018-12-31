@@ -9,52 +9,6 @@ The Pan-Tilt HAT module has four holes to mount the unit to the raspberry pi. In
 
 It's best to orient the module so that the head can rotate around the left edge of the PCB, as it is in the picture below.
 
----
-[1]: https://www.adafruit.com/product/3353
-[2]: https://www.adafruit.com/product/3099
-[3]: https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat
-# Raspberry Pi Surveillance Camera
-
-### Description
-This github repository contains project files related to building, programming, and deploying a Raspberyy Pi (RPi) for use as a security camera. Additionally, this unit has Adafruit's [Pan Tilt HAT][1] module that controls the angle of the [PiCamera][2]. The Raspberry Pi will host a Flask webserver that will serve a webpage that displays a live video feed and also a pan-tilt controller that will relay commands back to the Raspberry Pi to control the Pan Tilt servo mechanism. 
-
-### Objectives:
-+ Deploy a Raspberry Pi with a Pan Tilt HAT
-  + Program script to control pan-tilt hardware 
-  + Add scheduled job to run servo control script 
-  + Enable logging of servo status and/or script errors, including current positions
-  + Enable automated messaging of raspberry pi pan-tilt hardware status
-+ Capture pictures/video at set intervals throughout a 24 hour period
-  + Program script to control pi camera hardware
-  + Add scheduled job to run camera script in image capture mode 
-  + Add scheduled job to run camera script in video capture mode
-  + Enable logging of camera status, and/or script errors, including current capture setting 
-  + Add scheduled job to archive images and video
-  + Add scheduled job to delete archived images and video
-  + Enable automated messaging of raspberry pi storage status
-+ Deploy a webservice to locally stream video feeds to a webpage
-  + Program script to serve webpages
-  + Program script to control pan-tilt hardware via a web interface
-  + Add scheduled job to run web application script
-  + Enable logging of web app service status, and/or script errors,
-  + Enable automated messaging of web app service status
-+ Program setup shell script: 
-  + To enable cron job logging
-  + To add pthat_admin user
-  + To add firewall rules
-  + [ ] To enable port forwarding
----
-### RPi & PanTilt HAT Setup
-#### Assembling the Pan-Tilt HAT
-For complete details on assembling the Pan-Tilt HAT module refer to the follwing tutorial: ***[Assembling Pan-Tilt HAT][3]*** 
-
-<p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="Pan-tilt HAT" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-1.jpg" height="50%" width="50%"></a>
-<p align="center"><strong>Pimoroni Pan-Tilt HAT</strong></p>
-
-The Pan-Tilt HAT module has four holes to mount the unit to the raspberry pi. In addition to the four screw holes, the HAT module has a slot to route the servo cables and camera cable through the PCB for unobstructed movements. Finally, the bottom of the module has the 40 GPIO pin connectors to place directly onto the Raspberry Pi GPIO pins.
-
-It's best to orient the module so that the head can rotate around the left edge of the PCB, as it is in the picture below.
-
 <p align="center"><a href="https://learn.pimoroni.com/tutorial/sandyj/assembling-pan-tilt-hat"><img alt="HAT Orientation" src="https://learn.pimoroni.com/static/repos/learn/sandyj/assembling-pan-tilt-hat-3.jpg" height="50%" width="50%"></a>
 <p align="center"><strong>HAT module orientation</strong></p>
 
@@ -109,17 +63,6 @@ sudo raspi-config nonint do_camera 0
 
 ### Webpage build
 -->
-
----
-### Pipe Dreams:
-+ Weather-proof RPi and Pan Tilt HAT enclosure
-+ Record video based on motion detection 
-+ Schedule job to archive images in local NAS
-+ Automate post-capture image analysis to flag exceptions
-+ Enable direct messaging of image exceptions
-+ Remotely access webpage to view live video/image archives
-+ Develop ansible playbook to automate setup of IoT device
-
 ## Documentation & Support
 * ***[Pimoroni Pan-tilt HAT Github][6]***
 * ***[Pimoroni Pan-tilt HAT documentation][7]***
