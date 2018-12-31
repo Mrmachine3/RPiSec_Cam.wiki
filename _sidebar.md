@@ -1,8 +1,8 @@
 * **[Home][1]**
-* **[Hardware Setup]**
+* **Hardware Setup**
   * **[Raspberry Pi Setup][2]**
-  * **[Pan Tilt HAT Setup][3]**-->
-* **[Software Setup]**
+  * **[Pan Tilt HAT Setup][]**-->
+* **Software Setup**
 <!--  **[Pan Tilt Servo Script][4]**-->
 <!--  **[Raspberry Pi Camera Script][5]**-->
 <!--  **[Raspberry Pi Webserver Script][6]**-->
